@@ -1,0 +1,215 @@
+/*-----------------------------------*\
+  #sidebar.css — Profile sidebar & collapsible drawer
+\*-----------------------------------*/
+
+.sidebar {
+  margin-bottom: 16px;
+  max-height: 112px;
+  overflow: hidden;
+  transition:
+    max-height var(--transition-2),
+    width var(--transition-2),
+    padding var(--transition-2),
+    border-color var(--transition-1);
+}
+.sidebar.active {
+  max-height: 640px;
+}
+
+/* ── Top Row ── */
+.sidebar-info {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-right: 40px;
+}
+
+/* ── Avatar ── */
+.avatar-box {
+  flex-shrink: 0;
+  width: 68px;
+  height: 68px;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--border-default);
+  background: var(--bg-elevated);
+  transition:
+    width var(--transition-2),
+    height var(--transition-2),
+    border-radius var(--transition-2);
+}
+.avatar-box img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ── Name & Role ── */
+.info-content {
+  min-width: 0;
+  transition: opacity var(--transition-1);
+}
+
+.info-content .name {
+  color: var(--text-primary);
+  font-size: var(--fs-3);
+  font-weight: var(--fw-600);
+  line-height: 1.25;
+  margin-bottom: 6px;
+  letter-spacing: -0.02em;
+}
+
+.info-content .title {
+  display: inline-block;
+  color: var(--text-secondary);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+  padding: 3px 10px;
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-8);
+  font-weight: var(--fw-500);
+  letter-spacing: 0.01em;
+  line-height: 1.4;
+}
+
+/* ── Expand / Minimize Toggle Button ── */
+.info_more-btn {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: 0 13px 0 10px;
+  background: var(--bg-elevated);
+  border-left: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: var(--fs-8);
+  font-weight: var(--fw-500);
+  transition:
+    background var(--transition-1),
+    color var(--transition-1),
+    border-color var(--transition-1);
+  z-index: 2;
+}
+.info_more-btn::before { display: none; }
+.info_more-btn:hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+  border-color: var(--border-default);
+}
+.info_more-btn span { display: none; }
+.info_more-btn i[data-lucide],
+.info_more-btn svg {
+  width: 15px;
+  height: 15px;
+  color: var(--text-secondary);
+  transition: transform var(--transition-2), color var(--transition-1);
+}
+.info_more-btn:hover i[data-lucide],
+.info_more-btn:hover svg {
+  color: var(--text-primary);
+}
+.sidebar.active .info_more-btn i[data-lucide],
+.sidebar.active .info_more-btn svg {
+  transform: rotate(180deg);
+}
+
+/* ── Collapsible Details ── */
+.sidebar-info_more {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--transition-2), visibility var(--transition-2);
+}
+.sidebar.active .sidebar-info_more {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* ── Contacts List ── */
+.contacts-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.contact-info {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.contact-title {
+  font-family: var(--ff-mono);
+  font-size: 10.5px;
+  font-weight: var(--fw-500);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 2px;
+  line-height: 1.2;
+}
+
+.contact-info :is(.contact-link, time, address) {
+  font-size: var(--fs-6);
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color var(--transition-1);
+  line-height: 1.4;
+}
+.contact-info .contact-link:hover {
+  color: var(--text-primary);
+}
+.contact-info address {
+  font-style: normal;
+}
+
+/* ── Social Links ── */
+.social-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.social-item .social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-md);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  transition:
+    background var(--transition-1),
+    border-color var(--transition-1),
+    color var(--transition-1);
+}
+.social-item .social-link:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-default);
+  color: var(--text-primary);
+}
+.social-link svg {
+  width: 15px;
+  height: 15px;
+  fill: currentColor;
+}

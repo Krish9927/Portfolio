@@ -1,0 +1,255 @@
+/*-----------------------------------*\
+  #about.css — Bio, Services & Tech Stack
+\*-----------------------------------*/
+
+.about .article-title {
+  margin-bottom: 20px;
+}
+
+.about-text {
+  color: var(--text-secondary);
+  font-size: var(--fs-5);
+  font-weight: var(--fw-400);
+  line-height: 1.7;
+  max-width: 72ch;
+  margin-bottom: 34px;
+}
+.about-text p + p {
+  margin-top: 14px;
+}
+
+/* ── Service Cards ── */
+.service {
+  margin-bottom: 34px;
+}
+.service-title {
+  margin-bottom: 16px;
+}
+
+.service-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+.service-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  padding: 18px 20px;
+  border-radius: var(--radius-lg);
+  transition:
+    border-color var(--transition-1),
+    background var(--transition-1);
+}
+.service-item::before { display: none; }
+.service-item:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-default);
+}
+
+.service-icon-box {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-md);
+}
+.service-icon-box img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+.service-content-box {
+  text-align: left;
+  min-width: 0;
+}
+.service-item-title {
+  font-size: var(--fs-5);
+  font-weight: var(--fw-600);
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  line-height: 1.35;
+}
+.service-item-text {
+  font-size: var(--fs-6);
+  color: var(--text-secondary);
+  font-weight: var(--fw-400);
+  line-height: 1.6;
+}
+
+/* ── Skills Section ── */
+.skills-tech {
+  margin-top: 34px;
+}
+
+.skills-tech-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 16px;
+  margin-bottom: 16px;
+}
+.skills-tech-title {
+  font-size: var(--fs-2);
+  font-weight: var(--fw-600);
+  color: var(--text-primary);
+  min-width: 60px;
+}
+
+/* ── Filter Tabs ── */
+.skills-filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.skills-tab {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 30px;
+  padding: 4px 11px;
+  border-radius: var(--radius-sm);
+  font-size: var(--fs-7);
+  font-weight: var(--fw-500);
+  font-family: var(--ff-sans);
+  color: var(--text-muted);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  cursor: pointer;
+  transition:
+    color var(--transition-1),
+    background var(--transition-1),
+    border-color var(--transition-1),
+    opacity var(--transition-1);
+}
+.skills-tab:hover {
+  color: var(--text-primary);
+  background: var(--bg-hover);
+  border-color: var(--border-default);
+}
+.skills-tab.active,
+.skills-tab.skills-tab-highlight {
+  color: var(--text-primary);
+  background: var(--bg-active);
+  border-color: var(--border-strong);
+}
+.skills-tab.skills-tab-dim {
+  opacity: 0.4;
+}
+
+/* ── Work Stack Label ── */
+.tech-stack-label {
+  margin-bottom: 12px;
+}
+.tech-stack-label h3 {
+  font-family: var(--ff-mono);
+  font-size: var(--fs-8);
+  font-weight: var(--fw-500);
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.tech-stack-label h3::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border-subtle);
+}
+
+/* ── Tech Item Grid ── */
+.tech-stack-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(134px, 1fr));
+  gap: 8px;
+  list-style: none;
+}
+
+.tech-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 9px 12px;
+  transition:
+    background var(--transition-1),
+    border-color var(--transition-1),
+    opacity var(--transition-1);
+}
+.tech-item:hover {
+  background: var(--bg-hover);
+  border-color: var(--border-default);
+}
+.tech-item:hover .tech-icon-box {
+  color: var(--text-primary);
+}
+.tech-item.hidden { display: none; }
+
+.tech-item.highlighted {
+  background: var(--accent-dim);
+  border-color: var(--accent-border);
+}
+.tech-item.highlighted .tech-icon-box,
+.tech-item.highlighted .tech-name {
+  color: var(--accent);
+}
+.tech-item.dimmed {
+  opacity: 0.28;
+}
+
+.tech-icon-box {
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: var(--text-muted);
+  transition: color var(--transition-1);
+}
+.tech-icon-box i[data-lucide],
+.tech-icon-box svg {
+  width: 15px;
+  height: 15px;
+  stroke: currentColor;
+  fill: none;
+}
+.tech-name {
+  font-size: var(--fs-7);
+  font-weight: var(--fw-500);
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: color var(--transition-1);
+}
+
+.info_more-btn i[data-lucide] { width: 15px; height: 15px; }
+
+@media (max-width: 580px) {
+  .skills-tech-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .skills-tab {
+    min-height: 36px;
+    padding: 6px 12px;
+  }
+  .tech-stack-list {
+    grid-template-columns: repeat(auto-fill, minmax(118px, 1fr));
+  }
+}

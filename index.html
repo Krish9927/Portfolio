@@ -5,513 +5,222 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>vCard - Personal Portfolio</title>
+  <title>Krishna — Full Stack Developer</title>
 
-  <!--
-    - favicon
-  -->
   <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
-
-  <!--
-    - custom css link
-  -->
   <link rel="stylesheet" href="./assets/css/style.css">
 
-  <!--
-    - google font link
-  -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <!-- EmailJS SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    emailjs.init({ publicKey: "RuXI76EjOE6Ciiu2x" });
+  </script>
 </head>
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
-
   <main>
 
-    <!--
-      - #SIDEBAR
-    -->
-
+    <!-- ============================= SIDEBAR ============================= -->
     <aside class="sidebar" data-sidebar>
 
       <div class="sidebar-info">
-
         <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Richard hanrick" width="80">
+          <img src="./assets/images/my-avatar.png" alt="Krishna" width="80">
         </figure>
-
         <div class="info-content">
-          <h1 class="name" title="Richard hanrick">Richard hanrick</h1>
-
-          <p class="title">Web developer</p>
+          <h1 class="name" title="Krishna">Krishna</h1>
+          <p class="title">Full Stack Developer</p>
         </div>
-
         <button class="info_more-btn" data-sidebar-btn>
           <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
+          <i data-lucide="chevron-down"></i>
         </button>
-
       </div>
 
       <div class="sidebar-info_more">
-
         <div class="separator"></div>
 
         <ul class="contacts-list">
-
           <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
-
+            <div class="icon-box"><i data-lucide="mail"></i></div>
             <div class="contact-info">
               <p class="contact-title">Email</p>
-
-              <a href="mailto:richard@example.com" class="contact-link">richard@example.com</a>
+              <a href="mailto:Iamkrish9927@gmail.com" class="contact-link">Iamkrish9927@gmail.com</a>
             </div>
-
           </li>
-
           <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
+            <div class="icon-box"><i data-lucide="smartphone"></i></div>
             <div class="contact-info">
               <p class="contact-title">Phone</p>
-
-              <a href="tel:+12133522795" class="contact-link">+1 (213) 352-2795</a>
+              <a href="tel:+919927202281" class="contact-link">+91 9927202281</a>
             </div>
-
           </li>
-
           <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
+            <div class="icon-box"><i data-lucide="calendar"></i></div>
             <div class="contact-info">
               <p class="contact-title">Birthday</p>
-
-              <time datetime="1982-06-23">June 23, 1982</time>
+              <time datetime="2003-01-05">5 January 2003</time>
             </div>
-
           </li>
-
           <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
+            <div class="icon-box"><i data-lucide="map-pin"></i></div>
             <div class="contact-info">
               <p class="contact-title">Location</p>
-
-              <address>Sacramento, California, USA</address>
+              <address>Prayagraj, India</address>
             </div>
-
           </li>
-
         </ul>
 
         <div class="separator"></div>
 
         <ul class="social-list">
-
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
+            <a href="https://github.com/Krish9927" class="social-link" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
             </a>
           </li>
-
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
+            <a href="https://www.linkedin.com/in/krishna9927/" class="social-link" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
             </a>
           </li>
-
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
+            <a href="https://dev.to/imkrish" class="social-link" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7.42 10.05c-.18-.16-.46-.23-.84-.23H6l.02 2.44.04 2.45.56-.02c.41 0 .63-.07.83-.26.24-.24.26-.36.26-2.2 0-1.91-.02-1.96-.29-2.18zM0 4.94v14.12h24V4.94H0zM8.56 15.3c-.44.58-1.06.77-2.53.77H4.71V8.53h1.4c1.67 0 2.16.18 2.6.9.27.43.29.6.32 2.57.05 2.23-.02 2.73-.47 3.3zm5.09-5.47h-2.47v1.77h1.52v1.28l-.72.04-.75.03v1.77l1.22.03 1.2.04v1.28h-1.6c-1.53 0-1.6-.01-1.87-.3l-.3-.28v-3.16c0-3.02.01-3.18.25-3.48.23-.31.25-.31 1.88-.31h1.64v1.3zm4.68 5.45c-.17.43-.64.79-1 .79-.18 0-.45-.15-.67-.39-.32-.32-.45-.63-.82-2.08l-.9-3.39-.45-1.67h.76c.4 0 .75.02.75.05 0 .06 1.16 4.54 1.26 4.83.04.15.32-.7.73-2.3l.66-2.52.74-.04c.4-.02.73 0 .73.04 0 .14-1.67 6.38-1.8 6.68z"/></svg>
             </a>
           </li>
-
+          <li class="social-item">
+            <a href="https://x.com/Krishna875497" class="social-link" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </li>
+          <li class="social-item">
+            <a href="https://www.instagram.com/krishkashyap9927/" class="social-link" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+          </li>
         </ul>
-
       </div>
-
     </aside>
 
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
+    <!-- ============================= MAIN CONTENT ============================= -->
     <div class="main-content">
 
-      <!--
-        - #NAVBAR
-      -->
-
+      <!-- NAVBAR -->
       <nav class="navbar">
-
         <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
+          <li class="navbar-item"><button class="navbar-link active" data-nav-link>About</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Resume</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Projects</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Blog</button></li>
+          <li class="navbar-item"><button class="navbar-link" data-nav-link>Contact</button></li>
         </ul>
-
       </nav>
 
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
+      <!-- ============================= ABOUT ============================= -->
+      <article class="about active" data-page="about">
 
         <header>
           <h2 class="h2 article-title">About me</h2>
         </header>
 
         <section class="about-text">
-          <p>
-            I'm Creative Director and UI/UX Designer from Sydney, Australia, working in web development and print media.
-            I enjoy
-            turning complex problems into simple, beautiful and intuitive designs.
-          </p>
-
-          <p>
-            My job is to build your website so that it is functional and user-friendly but at the same time attractive.
-            Moreover, I
-            add personal touch to your product and make sure that is eye-catching and easy to use. My aim is to bring
-            across your
-            message and identity in the most creative way. I created web design for many famous brand companies.
-          </p>
+          <p>I'm a Full Stack Developer based in India, passionate about web development, software engineering, and artificial intelligence. I enjoy turning complex ideas into simple, modern, and meaningful digital experiences.</p>
+          <p>My focus is on building scalable, secure, and user-friendly applications with clean design and efficient functionality. I combine strong problem-solving skills with modern technologies to create solutions that make a real difference. I'm always exploring new technologies, improving my skills, and looking for opportunities to build innovative and impactful products.</p>
         </section>
-
-
-        <!--
-          - service
-        -->
 
         <section class="service">
-
           <h3 class="h3 service-title">What i'm doing</h3>
-
           <ul class="service-list">
 
+            
             <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
-              </div>
-
+              <div class="service-icon-box"><img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40"></div>
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web design</h4>
-
-                <p class="service-item-text">
-                  The most modern and high-quality design made at a professional level.
-                </p>
+                <h4 class="h4 service-item-title">Web Development</h4>
+                <p class="service-item-text">Building scalable, secure full-stack web applications using modern frameworks and best practices.</p>
               </div>
-
             </li>
-
             <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
-
+              <div class="service-icon-box"><img src="./assets/images/icon-design.svg" alt="design icon" width="40"></div>
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web development</h4>
-
-                <p class="service-item-text">
-                  High-quality development of sites at the professional level.
-                </p>
+                <h4 class="h4 service-item-title">Web Design</h4>
+                <p class="service-item-text">Crafting modern, responsive, and visually appealing UI/UX experiences tailored to user needs.</p>
               </div>
-
             </li>
 
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
-              </div>
-
+            <li class="service-item" style="display:none;">
+              <div class="service-icon-box"><img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40"></div>
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Mobile apps</h4>
-
-                <p class="service-item-text">
-                  Professional development of applications for iOS and Android.
-                </p>
+                <h4 class="h4 service-item-title">Mobile Apps</h4>
+                <p class="service-item-text">Developing cross-platform mobile applications for iOS and Android using React Native.</p>
               </div>
-
             </li>
 
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
-              </div>
-
+            <li class="service-item" style="display:none;">
+              <div class="service-icon-box"><img src="./assets/images/icon-dev.svg" alt="online teaching icon" width="40"></div>
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Photography</h4>
-
-                <p class="service-item-text">
-                  I make high-quality photos of any category at a professional level.
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials
-        -->
-
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Testimonials</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel lewis</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica miller</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily evans</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry william</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
+                <h4 class="h4 service-item-title">Online Teaching</h4>
+                <p class="service-item-text">Creating YouTube videos and mentoring learners on DSA, Core CS subjects, and Aptitude.</p>
               </div>
             </li>
 
           </ul>
-
         </section>
 
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
+        <section class="skills-tech">
+          <div class="skills-tech-header">
+            <h3 class="h3 skills-tech-title">Skills</h3>
+            <div class="skills-filter-tabs">
+              <button class="skills-tab active" data-skills-tab data-category="all">All</button>
+              <button class="skills-tab" data-skills-tab data-category="frontend">Frontend</button>
+              <button class="skills-tab" data-skills-tab data-category="backend">Backend</button>
+              <button class="skills-tab" data-skills-tab data-category="devops">DevOps</button>
+              <button class="skills-tab" data-skills-tab data-category="database">Databases</button>
+              <button class="skills-tab" data-skills-tab data-category="language">Languages</button>
+              <button class="skills-tab" data-skills-tab data-category="tools">Tools</button>
             </div>
+          </div>
 
-            <div class="modal-content">
+          <div class="tech-stack-label"><h3 class="h3">Work Stack</h3></div>
 
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
-
-            </div>
-
-          </section>
-
-        </div>
-
-
-        <!--
-          - clients
-        -->
-
-        <section class="clients">
-
-          <h3 class="h3 clients-title">Clients</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-1-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-2-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-3-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-4-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-5-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-6-color.png" alt="client logo">
-              </a>
-            </li>
-
+          <ul class="tech-stack-list">
+            <li class="tech-item" data-tech-category="frontend"><div class="tech-icon-box"><i data-lucide="atom"></i></div><span class="tech-name">React.js</span></li>
+            <li class="tech-item" data-tech-category="frontend"><div class="tech-icon-box"><i data-lucide="file-code-2"></i></div><span class="tech-name">JavaScript</span></li>
+            <li class="tech-item" data-tech-category="frontend"><div class="tech-icon-box"><i data-lucide="wind"></i></div><span class="tech-name">Tailwind CSS</span></li>
+            <li class="tech-item" data-tech-category="frontend"><div class="tech-icon-box"><i data-lucide="code-2"></i></div><span class="tech-name">HTML5</span></li>
+            <li class="tech-item" data-tech-category="frontend"><div class="tech-icon-box"><i data-lucide="paintbrush"></i></div><span class="tech-name">CSS3</span></li>
+            <li class="tech-item" data-tech-category="backend"><div class="tech-icon-box"><i data-lucide="server"></i></div><span class="tech-name">Node.js</span></li>
+            <li class="tech-item" data-tech-category="backend"><div class="tech-icon-box"><i data-lucide="network"></i></div><span class="tech-name">Express.js</span></li>
+            <li class="tech-item" data-tech-category="backend"><div class="tech-icon-box"><i data-lucide="radio"></i></div><span class="tech-name">Socket.io</span></li>
+            <li class="tech-item" data-tech-category="backend"><div class="tech-icon-box"><i data-lucide="zap"></i></div><span class="tech-name">Redis</span></li>
+            <li class="tech-item" data-tech-category="backend"><div class="tech-icon-box"><i data-lucide="key-round"></i></div><span class="tech-name">JWT</span></li>
+            <li class="tech-item" data-tech-category="database"><div class="tech-icon-box"><i data-lucide="leaf"></i></div><span class="tech-name">MongoDB</span></li>
+            <li class="tech-item" data-tech-category="database"><div class="tech-icon-box"><i data-lucide="cylinder"></i></div><span class="tech-name">PostgreSQL</span></li>
+            <li class="tech-item" data-tech-category="database"><div class="tech-icon-box"><i data-lucide="database"></i></div><span class="tech-name">MySQL</span></li>
+            <li class="tech-item" data-tech-category="devops"><div class="tech-icon-box"><i data-lucide="container"></i></div><span class="tech-name">Docker</span></li>
+            <li class="tech-item" data-tech-category="devops"><div class="tech-icon-box"><i data-lucide="git-branch"></i></div><span class="tech-name">GitHub Actions</span></li>
+            <li class="tech-item" data-tech-category="devops"><div class="tech-icon-box"><i data-lucide="git-merge"></i></div><span class="tech-name">Git</span></li>
+            <li class="tech-item" data-tech-category="language"><div class="tech-icon-box"><i data-lucide="braces"></i></div><span class="tech-name">Python</span></li>
+            <li class="tech-item" data-tech-category="language"><div class="tech-icon-box"><i data-lucide="cpu"></i></div><span class="tech-name">C++</span></li>
+            <li class="tech-item" data-tech-category="language"><div class="tech-icon-box"><i data-lucide="terminal"></i></div><span class="tech-name">C</span></li>
+            <li class="tech-item" data-tech-category="language"><div class="tech-icon-box"><i data-lucide="table-2"></i></div><span class="tech-name">SQL</span></li>
+            <li class="tech-item" data-tech-category="tools"><div class="tech-icon-box"><i data-lucide="code"></i></div><span class="tech-name">VS Code</span></li>
+            <li class="tech-item" data-tech-category="tools"><div class="tech-icon-box"><i data-lucide="send"></i></div><span class="tech-name">Postman</span></li>
           </ul>
-
         </section>
+
+        <section class="clients" style="display:none;"></section>
 
       </article>
 
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
+      <!-- ============================= RESUME ============================= -->
       <article class="resume" data-page="resume">
 
         <header>
@@ -519,432 +228,113 @@
         </header>
 
         <section class="timeline">
-
           <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
+            <div class="icon-box"><i data-lucide="book-open"></i></div>
             <h3 class="h3">Education</h3>
           </div>
-
           <ol class="timeline-list">
-
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">University school of the arts</h4>
-
-              <span>2007 — 2008</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
+              <h4 class="h4 timeline-item-title">Motilal Nehru National Institute of Technology Allahabad</h4>
+              <span>Aug 2024 — Present</span>
+              <p class="timeline-text">Master of Computer Applications (MCA) — CPI: 8.21 / 10 (Till 4th Semester)</p>
             </li>
-
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">New york academy of art</h4>
-
-              <span>2006 — 2007</span>
-
-              <p class="timeline-text">
-                Ratione voluptatem sequi nesciunt, facere quisquams facere menda ossimus, omnis voluptas assumenda est
-                omnis..
-              </p>
-
+              <h4 class="h4 timeline-item-title">Makhanlal Chaturvedi National University</h4>
+              <span>Oct 2020 — May 2023</span>
+              <p class="timeline-text">Bachelor of Computer Applications (BCA) — Percentage: 79.90%</p>
             </li>
-
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">High school of art and design</h4>
-
-              <span>2002 — 2004</span>
-
-              <p class="timeline-text">
-                Duis aute irure dolor in reprehenderit in voluptate, quila voluptas mag odit aut fugit, sed consequuntur
-                magni dolores
-                eos.
-              </p>
-
+              <h4 class="h4 timeline-item-title">St Mary's School, CBSE — Class XII</h4>
+              <span>Apr 2019 — Mar 2020</span>
+              <p class="timeline-text">Percentage: 84%</p>
             </li>
-
+            <li class="timeline-item">
+              <h4 class="h4 timeline-item-title">St Mary's School, CBSE — Class X</h4>
+              <span>Apr 2017 — Mar 2018</span>
+              <p class="timeline-text">Percentage: 73%</p>
+            </li>
           </ol>
-
         </section>
 
         <section class="timeline">
-
           <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
-            </div>
-
-            <h3 class="h3">Experience</h3>
+            <div class="icon-box"><i data-lucide="trophy"></i></div>
+            <h3 class="h3">Achievements</h3>
           </div>
-
           <ol class="timeline-list">
-
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Creative director</h4>
-
-              <span>2015 — Present</span>
-
-              <p class="timeline-text">
-                Nemo enim ipsam voluptatem blanditiis praesentium voluptum delenit atque corrupti, quos dolores et qvuas
-                molestias
-                exceptur.
-              </p>
-
+              <h4 class="h4 timeline-item-title">AIR 160 — NIMCET 2024</h4>
+              <p class="timeline-text">Secured All India Rank 160 among 25,000+ candidates in NIMCET 2024.</p>
             </li>
-
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Art director</h4>
-
-              <span>2013 — 2015</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
+              <h4 class="h4 timeline-item-title">Top 10 Finalist — DEVJAM Hackathon</h4>
+              <p class="timeline-text">Selected as a Top 10 Finalist; collaborated in a 4-member team to build full-stack application features.</p>
             </li>
-
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Web designer</h4>
-
-              <span>2010 — 2013</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
+              <h4 class="h4 timeline-item-title">Competitive Programming</h4>
+              <p class="timeline-text">Ranked in the Top 11.23% of LeetCode Weekly Contests. Solved 800+ DSA problems across LeetCode and GeeksforGeeks. Peak 1100+ Codeforces rating.</p>
             </li>
-
           </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Web design</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Graphic design</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Branding</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">WordPress</h5>
-                <data value="50">50%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
         </section>
 
       </article>
 
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
+      <!-- ============================= PROJECTS ============================= -->
+      <article class="projects" data-page="projects">
 
         <header>
-          <h2 class="h2 article-title">Portfolio</h2>
+          <h2 class="h2 article-title">Projects</h2>
         </header>
 
-        <section class="projects">
+        <section class="project-showcase">
 
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web design</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Applications</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
+          <div class="project-featured">
+            <div class="project-featured-frame">
+              <div class="pf-screen">
+                <img id="pf-img" src="./assets/images/chatnova.png" alt="ChatNova" loading="lazy">
               </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web design</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Applications</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
-            </ul>
-
+            </div>
+            <div class="project-featured-info">
+              <div class="pf-meta">
+                <span class="pf-category" id="pf-category">Full-Stack</span>
+              </div>
+              <h3 class="pf-title" id="pf-title">ChatNova</h3>
+              <p class="pf-desc" id="pf-desc">Enterprise-grade real-time messaging platform with polyglot persistence (MongoDB + PostgreSQL + Redis), cursor-based pagination, heartbeat presence, multi-language AI translation, and a fully containerised CI/CD pipeline.</p>
+              <ul class="pf-tags" id="pf-tags">
+                <li>React 18</li><li>Node.js</li><li>Socket.io</li><li>PostgreSQL</li><li>MongoDB</li><li>Redis</li><li>Docker</li>
+              </ul>
+              <div class="pf-actions">
+                <a href="https://chatnova-1-pad9.onrender.com/" class="pf-btn pf-btn--primary" id="pf-live" target="_blank" rel="noopener">
+                  <i data-lucide="external-link"></i> Live Demo
+                </a>
+                <a href="https://github.com/Krish9927/ChatNova" class="pf-btn pf-btn--ghost" id="pf-github" target="_blank" rel="noopener">
+                  <i data-lucide="git-branch"></i> GitHub
+                </a>
+              </div>
+            </div>
           </div>
 
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Finance</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Orizon</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Fundo</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Brawlhalla</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">DSM.</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">MetaSpark</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Summary</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Task Manager</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Arrival</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-          </ul>
+          <div class="project-thumbs-wrap">
+            <div class="project-thumbs-nav">
+              <button class="pthumb-nav-btn" id="proj-prev" aria-label="Previous project"><i data-lucide="chevron-left"></i></button>
+              <div class="project-thumbs" id="project-thumbs">
+                <button class="pthumb active" data-proj-idx="0"><span class="pthumb-num">1</span><img src="./assets/images/chatnova.png" alt="ChatNova"></button>
+                <button class="pthumb" data-proj-idx="1"><span class="pthumb-num">2</span><img src="./assets/images/gethired.png" alt="GetHired"></button>
+                <button class="pthumb" data-proj-idx="2"><span class="pthumb-num">3</span><img src="./assets/images/aiassistant.png" alt="AIChatAssistant"></button>
+                <button class="pthumb" data-proj-idx="3"><span class="pthumb-num">4</span><img src="./assets/images/stockforecast.png" alt="Stock Prediction Portal"></button>
+                <button class="pthumb" data-proj-idx="4"><span class="pthumb-num">5</span><img src="./assets/images/Authentication.png" alt="Authentication"></button>
+                <button class="pthumb" data-proj-idx="5"><span class="pthumb-num">6</span><img src="./assets/images/healthub.png" alt="HealthHub"></button>
+                <button class="pthumb" data-proj-idx="6"><span class="pthumb-num">7</span><img src="./assets/images/cssproject.png" alt="CSS Project"></button>
+              </div>
+              <button class="pthumb-nav-btn" id="proj-next" aria-label="Next project"><i data-lucide="chevron-right"></i></button>
+            </div>
+          </div>
 
         </section>
 
       </article>
 
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
+      <!-- ============================= BLOG ============================= -->
       <article class="blog" data-page="blog">
 
         <header>
@@ -952,191 +342,80 @@
         </header>
 
         <section class="blog-posts">
-
           <ul class="blog-posts-list">
 
             <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
+              <a href="https://dev.to/imkrish/building-real-time-chat-with-socketio-redis-pubsub-51k2" target="_blank" rel="noopener">
+                <figure class="blog-banner-box"><img src="./assets/images/blog-1.jpg" alt="Socket.io & Redis" loading="lazy"></figure>
                 <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
-
-                  <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
-                  </p>
-
+                  <div class="blog-meta"><p class="blog-category">Backend</p><span class="dot"></span><time datetime="2026-07-10">Jul 10, 2026</time></div>
+                  <h3 class="h3 blog-item-title">Building Real-Time Chat with Socket.io &amp; Redis Pub/Sub</h3>
+                  <p class="blog-text">How I scaled WebSocket connections across multiple Node.js servers using Redis pub/sub adapter and heartbeat-driven presence tracking in ChatNova.</p>
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
+              <a href="https://dev.to/imkrish/rag-based-resume-ats-scoring-with-qdrant-and-google-gemini" target="_blank" rel="noopener">
+                <figure class="blog-banner-box"><img src="./assets/images/blog-2.jpg" alt="RAG ATS Scoring" loading="lazy"></figure>
                 <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
+                  <div class="blog-meta"><p class="blog-category">AI / ML</p><span class="dot"></span><time datetime="2026-06-18">Jun 18, 2026</time></div>
+                  <h3 class="h3 blog-item-title">RAG-Based Resume ATS Scoring with Qdrant &amp; Google Gemini</h3>
+                  <p class="blog-text">Deep dive into how I built a 40/60 hybrid ATS scoring engine using Qdrant vector search, Gemini embeddings, and PDF parsing for the GetHired platform.</p>
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
+              <a href="https://dev.to/imkrish/polyglot-persistence-mongodb-postgresql-redis-in-one-app" target="_blank" rel="noopener">
+                <figure class="blog-banner-box"><img src="./assets/images/blog-3.jpg" alt="Polyglot Persistence" loading="lazy"></figure>
                 <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
+                  <div class="blog-meta"><p class="blog-category">Database</p><span class="dot"></span><time datetime="2026-05-30">May 30, 2026</time></div>
+                  <h3 class="h3 blog-item-title">Polyglot Persistence: MongoDB, PostgreSQL &amp; Redis Together</h3>
+                  <p class="blog-text">Why I chose three different databases in a single app — PostgreSQL for indexed messages, MongoDB for user profiles, and Redis for ephemeral presence and pub/sub.</p>
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
+              <a href="https://dev.to/imkrish/multi-stage-docker-builds-and-github-actions-cicd" target="_blank" rel="noopener">
+                <figure class="blog-banner-box"><img src="./assets/images/blog-4.jpg" alt="Docker CI/CD" loading="lazy"></figure>
                 <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
+                  <div class="blog-meta"><p class="blog-category">DevOps</p><span class="dot"></span><time datetime="2026-05-05">May 5, 2026</time></div>
+                  <h3 class="h3 blog-item-title">Multi-Stage Docker Builds &amp; GitHub Actions CI/CD Pipeline</h3>
+                  <p class="blog-text">Step-by-step walkthrough of containerising a full-stack app with multi-stage Docker builds and automating deployments using GitHub Actions with live service containers.</p>
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
+              <a href="https://dev.to/imkrish/jwt-authentication-django-rest-framework-react" target="_blank" rel="noopener">
+                <figure class="blog-banner-box"><img src="./assets/images/blog-5.jpg" alt="JWT Auth" loading="lazy"></figure>
                 <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
+                  <div class="blog-meta"><p class="blog-category">Full-Stack</p><span class="dot"></span><time datetime="2026-04-12">Apr 12, 2026</time></div>
+                  <h3 class="h3 blog-item-title">JWT Authentication with Django REST Framework &amp; React</h3>
+                  <p class="blog-text">A complete guide to implementing secure JWT cookie authentication, token refresh, role-based access control, and protected routes across a DRF + React stack.</p>
                 </div>
-
               </a>
             </li>
 
             <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
+              <a href="https://dev.to/imkrish/lstm-finbert-stock-prediction-hybrid-model" target="_blank" rel="noopener">
+                <figure class="blog-banner-box"><img src="./assets/images/blog-6.jpg" alt="LSTM FinBERT" loading="lazy"></figure>
                 <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
+                  <div class="blog-meta"><p class="blog-category">AI / ML</p><span class="dot"></span><time datetime="2026-03-20">Mar 20, 2026</time></div>
+                  <h3 class="h3 blog-item-title">LSTM + FinBERT: Building a Hybrid Stock Prediction Model</h3>
+                  <p class="blog-text">How I combined LSTM time-series forecasting with FinBERT sentiment analysis in a 65/35 fusion model to generate BUY/SELL signals with 95% confidence intervals.</p>
                 </div>
-
               </a>
             </li>
 
           </ul>
-
         </section>
 
       </article>
 
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
+      <!-- ============================= CONTACT ============================= -->
       <article class="contact" data-page="contact">
 
         <header>
@@ -1146,56 +425,49 @@
         <section class="mapbox" data-mapbox>
           <figure>
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
-              width="400" height="300" loading="lazy"></iframe>
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3601.4906401611803!2d81.86437827503886!3d25.49519907751295!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399acb5531498033%3A0x21c8c0ab9e63c66b!2sMotilal%20Nehru%20National%20Institute%20of%20Technology%20Allahabad!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              width="400" height="300" loading="lazy" allowfullscreen
+              style="border:0;" referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
           </figure>
         </section>
 
         <section class="contact-form">
-
           <h3 class="h3 form-title">Contact Form</h3>
 
-          <form action="#" class="form" data-form>
+          <!-- feedback banner -->
+          <div class="form-feedback" id="form-feedback" aria-live="polite"></div>
 
+          <form action="#" class="form" data-form id="contact-form">
             <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
+              <div class="form-field">
+                <label for="contact-name" class="form-label">Full Name</label>
+                <input type="text" id="contact-name" name="name" class="form-input" placeholder="Your full name" required data-form-input>
+              </div>
+              <div class="form-field">
+                <label for="contact-email" class="form-label">Email Address</label>
+                <input type="email" id="contact-email" name="email" class="form-input" placeholder="you@example.com" required data-form-input>
+              </div>
             </div>
-
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
-
+            <div class="form-field form-field--full">
+              <label for="contact-message" class="form-label">Message</label>
+              <textarea id="contact-message" name="message" class="form-input" placeholder="Write your message..." required data-form-input></textarea>
+            </div>
             <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
+              <i data-lucide="send" class="btn-icon"></i>
+              <i data-lucide="loader-circle" class="btn-spinner" style="display:none;"></i>
+              <span class="btn-label">Send Message</span>
             </button>
-
           </form>
-
         </section>
 
       </article>
 
     </div>
-
   </main>
 
-
-
-
-
-
-  <!--
-    - custom js link
-  -->
   <script src="./assets/js/script.js"></script>
-
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <script>lucide.createIcons();</script>
 
 </body>
-
 </html>
